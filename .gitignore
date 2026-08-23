@@ -1,0 +1,14 @@
+app/node_modules/
+app/dist/
+app/.parcel-cache/
+app/.dev-dist/
+app/.official-dist/
+app/.preview-dist/
+app/.testnet-dist/
+
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+

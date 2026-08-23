@@ -1,0 +1,23 @@
+{
+  "devnet": {
+    "transaction_hash": "0xf1679bb56cc1e02e6b28ec808c26727433b3045beccdc21de890bae722aa2031"
+  },
+  "testnet": {
+    "transaction_hash": "0x908cb9facbb6b265e9a5c5cd62b11ace1db712c5b76c4483ced69b056b6d9125",
+    "explorer_url": "https://pudge.explorer.nervos.org/transaction/0x908cb9facbb6b265e9a5c5cd62b11ace1db712c5b76c4483ced69b056b6d9125",
+    "block_hash": "0x4fb86745a31d308e80b4904e3a523e8492d46f9dcffa506b799ff1c0f212de2d",
+    "block_height": 22176211,
+    "output_index": 0,
+    "cell_status": "live",
+    "content_type": "image/jpeg",
+    "image_payload_bytes": 16349,
+    "transaction_size_bytes": 17358,
+    "transaction_fee_ckb": "0.00017362",
+    "type_script": {
+      "code_hash": "0x5e063b4c0e7abeaa6a428df3b693521a3050934cf3b0ae97a800d1bc31449398",
+      "hash_type": "data1",
+      "args": "0xdbd38684a81bf7a261eedbf1770cdb963edebc0ccf29957bfc79bb23de6f6cb4"
+    }
+  }
+}
+

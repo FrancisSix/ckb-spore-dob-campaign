@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071611"/>
+      <stop offset="1" stop-color="#020806"/>
+    </linearGradient>
+    <linearGradient id="cell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#89ffad"/>
+      <stop offset="1" stop-color="#35d999"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#65f6a1" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#65f6a1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7dffc0" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" rx="72" fill="url(#bg)"/>
+  <rect width="800" height="800" rx="72" fill="url(#grid)"/>
+  <circle cx="400" cy="360" r="330" fill="url(#glow)"/>
+  <g fill="none" stroke="#79f7a6" stroke-opacity=".24">
+    <ellipse cx="400" cy="360" rx="275" ry="168" transform="rotate(24 400 360)"/>
+    <ellipse cx="400" cy="360" rx="275" ry="168" transform="rotate(-24 400 360)"/>
+    <ellipse cx="400" cy="360" rx="168" ry="275"/>
+  </g>
+  <rect x="260" y="220" width="280" height="280" rx="66" fill="#52e994" opacity=".18" filter="url(#shadow)"/>
+  <rect x="276" y="236" width="248" height="248" rx="58" fill="#0b2118" stroke="url(#cell)" stroke-width="4"/>
+  <path d="M329 321h54v-35h34v35h54v35h-54v78h-34v-78h-54z" fill="url(#cell)"/>
+  <circle cx="400" cy="360" r="109" fill="none" stroke="#9affbd" stroke-opacity=".15" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="586" fill="#effff5" font-size="62" font-weight="800" letter-spacing="3">CKB DOB</text>
+    <text x="400" y="632" fill="#79f7a6" font-size="19" font-weight="700" letter-spacing="8">FULLY ON-CHAIN</text>
+    <text x="400" y="690" fill="#8aa99a" font-size="17" letter-spacing="2">MEDIA AS CELL DATA · OWNER CONTROLLED</text>
+  </g>
+  <g fill="#79f7a6">
+    <circle cx="118" cy="118" r="6"/><circle cx="682" cy="118" r="6"/>
+    <circle cx="118" cy="682" r="6"/><circle cx="682" cy="682" r="6"/>
+  </g>
+</svg>
